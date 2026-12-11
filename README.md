@@ -1,4 +1,4 @@
-# THE MONEY EMPIRE — GDKTPL 10, Bài 7
+# Thuyettrinh — GDKTPL 10, Bài 7
 
 Website thuyết trình tương tác cho bài **Sản xuất kinh doanh và các mô hình sản xuất kinh doanh** (sách Kết nối tri thức với cuộc sống).
 
